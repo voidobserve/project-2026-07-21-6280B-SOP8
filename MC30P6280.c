@@ -298,6 +298,7 @@ void led_all_off(void)
 
 #if ((PRODUCT_TYPE == PRODUCT_TYPE_P004_JW) ||                                 \
      (PRODUCT_TYPE == PRODUCT_TYPE_P004_DW) ||                                 \
+     (PRODUCT_TYPE == PRODUCT_TYPE_P004_DW_30_MIN) ||                          \
      (PRODUCT_TYPE == PRODUCT_TYPE_P004_DS))
 // 只有四个指示灯的设备，才有 led1 的接口
 
@@ -439,6 +440,7 @@ void key_scan(void)
                 pen_pwr_off();
 #if ((PRODUCT_TYPE == PRODUCT_TYPE_P004_JW) ||                                 \
      (PRODUCT_TYPE == PRODUCT_TYPE_P004_DW) ||                                 \
+     (PRODUCT_TYPE == PRODUCT_TYPE_P004_DW_30_MIN) ||                          \
      (PRODUCT_TYPE == PRODUCT_TYPE_P004_DS))
                 // 有四个指示灯的设备
                 flag_led_1_on = 0;
@@ -489,6 +491,7 @@ void key_scan(void)
 }
 
 #elif ((PRODUCT_TYPE == PRODUCT_TYPE_P004_DW) ||                               \
+       (PRODUCT_TYPE == PRODUCT_TYPE_P004_DW_30_MIN) ||                        \
        (PRODUCT_TYPE == PRODUCT_TYPE_P004_DS))
 // 按键 单击 来进行开关机
 
@@ -573,6 +576,7 @@ void key_scan(void)
                 // 通过按键关机之后，立即关闭指示灯，不等led刷新
                 pen_pwr_off();
 #if ((PRODUCT_TYPE == PRODUCT_TYPE_P004_DW) ||                                 \
+     (PRODUCT_TYPE == PRODUCT_TYPE_P004_DW_30_MIN) ||                          \
      (PRODUCT_TYPE == PRODUCT_TYPE_P004_DS))
                 // 如果有四个指示灯
 
@@ -632,6 +636,7 @@ void key_scan(void)
 
 #if ((PRODUCT_TYPE == PRODUCT_TYPE_P004_JW) ||                                 \
      (PRODUCT_TYPE == PRODUCT_TYPE_P004_DW) ||                                 \
+     (PRODUCT_TYPE == PRODUCT_TYPE_P004_DW_30_MIN) ||                                 \
      (PRODUCT_TYPE == PRODUCT_TYPE_P004_DS))
 // 有四个指示灯的设备
 
@@ -908,6 +913,7 @@ void led_status_handle(void)
 
 #if ((PRODUCT_TYPE == PRODUCT_TYPE_P004_JW) ||                                 \
      (PRODUCT_TYPE == PRODUCT_TYPE_P004_DW) ||                                 \
+     (PRODUCT_TYPE == PRODUCT_TYPE_P004_DW_30_MIN) ||                                 \
      (PRODUCT_TYPE == PRODUCT_TYPE_P004_DS))
 // 有四个指示灯的设备
 
@@ -1217,6 +1223,7 @@ void int_isr(void) __interrupt
 
 #if ((PRODUCT_TYPE == PRODUCT_TYPE_P004_JW) ||                                 \
      (PRODUCT_TYPE == PRODUCT_TYPE_P004_DW) ||                                 \
+     (PRODUCT_TYPE == PRODUCT_TYPE_P004_DW_30_MIN) ||                                 \
      (PRODUCT_TYPE == PRODUCT_TYPE_P004_DS))
                             // 四个指示灯的设备
                             flag_led_1_on = 0;
